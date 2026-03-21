@@ -1,0 +1,13 @@
+{
+    "invalid_origin_dest_date": "Kota asal, tujuan, dan tanggal keberangkatan wajib diisi",
+    "invalid_departure_date": "Format tanggal keberangkatan salah. Gunakan YYYY-MM-DD",
+    "invalid_arrival_date": "Format tanggal keberangkatan salah. Use YYYY-MM-DD",
+    "arrival_must_be_after_departure": "Tanggal kedatangan harus sama atau lebih dari keberangkatan",
+    "invalid_min_price": "min_price harus berupa angka",
+    "invalid_max_price": "max_price harus berupa angka",
+    "invalid_stops": "stops harus berupa angka",
+    "internal_server_error": "Gagal mencari penerbangan",
+    "invalid_passenger_input": "Format passenger salah, harus angka lebih dari 0",
+    "invalid_airline": "Airline tidak valid",
+    "invalid_cabin_class": "Cabin class tidak valid"
+}

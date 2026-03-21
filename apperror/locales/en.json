@@ -1,0 +1,13 @@
+{
+    "invalid_origin_dest_date": "Origin, Destination and Departure Time are required",
+    "invalid_departure_date": "Invalid departure_date format. Use YYYY-MM-DD",
+    "invalid_arrival_date": "Invalid arrival_date format. Use YYYY-MM-DD",
+    "arrival_must_be_after_departure": "Arrival date must be same or after departure",
+    "invalid_min_price": "min_price must be a number",
+    "invalid_max_price": "max_price must be a number",
+    "invalid_stops": "stops must be a number",
+    "internal_server_error": "Failed to search flights",
+    "invalid_passenger_input": "Invalid passenger input, must be number more than 0",
+    "invalid_airline": "Invalid airline",
+    "invalid_cabin_class": "Invalid cabin class"
+}
