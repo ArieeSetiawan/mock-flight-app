@@ -39,25 +39,32 @@ Request flow:
 
 Make sure you have the following installed:
 
-Go (>= 1.22)
-Redis (running on localhost:6379)
+- **Go** (>= 1.22)
+- **Redis** (running on `localhost:6379`)
 
-# Install Redis (WSL / Ubuntu)
+### Install Redis (WSL / Ubuntu)
+
+```bash
 sudo apt update
 sudo apt install redis-server -y
 sudo service redis-server start
+```
 
-# macOS (using Homebrew):
+### macOS (using Homebrew):
 
+```bash
 brew install redis
 brew services start redis
+```
 
-# Verify Redis
+### Verify Redis
+```bash
 redis-cli ping
-
-Expected:
-
+```
+Expected: 
+```bash
 PONG
+```
 
 If you use another OS, please install Redis using your system’s package manager.
 
@@ -143,6 +150,7 @@ Example:
   "error": "min_price harus berupa angka",
   "error_id": "iZZGCYcmy"
 }
+```
 
 ## Technical Notes
 
