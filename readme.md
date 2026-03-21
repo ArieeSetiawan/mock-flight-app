@@ -35,6 +35,34 @@ Request flow:
 
 ---
 
+## Prerequisites
+
+Make sure you have the following installed:
+
+Go (>= 1.22)
+Redis (running on localhost:6379)
+
+# Install Redis (WSL / Ubuntu)
+sudo apt update
+sudo apt install redis-server -y
+sudo service redis-server start
+
+# macOS (using Homebrew):
+
+brew install redis
+brew services start redis
+
+# Verify Redis
+redis-cli ping
+
+Expected:
+
+PONG
+
+If you use another OS, please install Redis using your system’s package manager.
+
+---
+
 ## Setup
 
 ### 1. Clone
