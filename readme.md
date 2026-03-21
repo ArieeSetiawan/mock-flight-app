@@ -143,7 +143,13 @@ If retry succeeds:
 
 ## Error response
 
-Example:
+API returns errors in a consistent JSON format with a unique `error_id` for tracing.
+
+- Clients can specify the language using the `Accept-Language` header.
+- Default language: `id` (Indonesian)
+- Supported languages: `id`, `en`
+
+Example Indonesian:
 
 ```json
 {
