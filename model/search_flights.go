@@ -32,7 +32,16 @@ type FlightsMetadata struct {
 }
 
 type SearchFlightsResponse struct {
-	SearchRequest SearchFlights   `json:"search_request"`
-	Metadata      FlightsMetadata `json:"metadata"`
-	Flights       []Flights       `json:"flights"`
+	SearchRequest CoreSearchRequest `json:"search_request"`
+	Metadata      FlightsMetadata   `json:"metadata"`
+	Flights       []Flights         `json:"flights"`
+}
+
+type CoreSearchRequest struct {
+	Origin        string `json:"origin"`
+	Destination   string `json:"destination"`
+	DepartureDate string `json:"departure_date"`
+	ArrivalDate   string `json:"arrival_date,omitempty"`
+	Passengers    int    `json:"passengers"`
+	CabinClass    string `json:"cabin_class,omitempty"`
 }

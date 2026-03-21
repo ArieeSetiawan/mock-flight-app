@@ -136,8 +136,17 @@ func (h *FlightHandler) SearchFlights(c *fiber.Ctx) error {
 
 	filtered := h.service.FilterAndSortFlights(flights, searchRequest)
 
+	coreSearch := model.CoreSearchRequest{
+		Origin:        searchRequest.Origin,
+		Destination:   searchRequest.Destination,
+		DepartureDate: searchRequest.DepartureDate,
+		ArrivalDate:   searchRequest.ArrivalDate,
+		Passengers:    searchRequest.Passengers,
+		CabinClass:    searchRequest.CabinClass,
+	}
+
 	resp := model.SearchFlightsResponse{
-		SearchRequest: searchRequest,
+		SearchRequest: coreSearch,
 		Metadata:      metadata,
 		Flights:       filtered,
 	}
